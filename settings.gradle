@@ -1,0 +1,3 @@
+rootProject.name = "VirtualSound"
+include ':app'
+include ':xposedstub'
