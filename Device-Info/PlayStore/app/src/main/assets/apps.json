@@ -1,0 +1,37 @@
+[
+  {
+    "id": "android-platform-tools",
+    "name": "Android SDK Platform Tools",
+    "source": "Google Official (developer.android.com)",
+    "category": "ADB & Fastboot",
+    "url": "https://developer.android.com/tools/releases/platform-tools"
+  },
+  {
+    "id": "pixel-ota",
+    "name": "Google Pixel OTA Images",
+    "source": "Google Developers",
+    "category": "Official Firmware",
+    "url": "https://developers.google.com/android/ota"
+  },
+  {
+    "id": "android-security-bulletins",
+    "name": "Android Security Bulletins",
+    "source": "source.android.com",
+    "category": "Security & Patch",
+    "url": "https://source.android.com/docs/security/bulletin"
+  },
+  {
+    "id": "gki-docs",
+    "name": "Generic Kernel Image (GKI) Docs",
+    "source": "source.android.com",
+    "category": "Kernel & Boot",
+    "url": "https://source.android.com/docs/core/architecture/kernel/generic-kernel-image"
+  },
+  {
+    "id": "avb-docs",
+    "name": "Android Verified Boot (AVB 2.0)",
+    "source": "source.android.com",
+    "category": "Boot Verification",
+    "url": "https://source.android.com/docs/security/features/verifiedboot/avb"
+  }
+]
